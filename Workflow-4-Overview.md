@@ -50,7 +50,7 @@ ICEES already has functionality for sex-based stratification including and exclu
 
 >We will need to capture directionality as part of the output for the workflow
 
-I take this as meaning information regarding relative frequencies of events in more depth than it currently exists e.g. contingency tables, boolean information along edges representing whether x increases/decreases y, odds ratios etc. To my knowledge ICEES does not currently support this, but I believe support for these kinds of operations is being worked on i.e. there will just be the matter of displaying it.
+I take this as meaning information regarding relative frequencies of events in more depth than it currently exists e.g. contingency tables, boolean information along edges representing whether x increases/decreases y, odds ratios etc. To my knowledge ICEES does not currently support this, but I believe support for these kinds of operations is being worked on i.e. there will just be the matter of displaying it. Update: something like this is intended to be a feature of [robokop-viewer](https://github.com/xu-hao/robokop-viewer)
 
 ### ROBOKOP:
 
